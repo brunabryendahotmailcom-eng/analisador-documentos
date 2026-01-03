@@ -1,0 +1,15 @@
+main.py
+    ↓
+main_app.py (inicia aplicação)
+    ↓
+document_processor.py (recebe arquivo)
+    ↓
+pdf_processor.py (se for PDF, converte para imagem)
+    ↓
+ocr_engine.py (extrai texto da imagem)
+    ↓
+cnh_extractor.py (extrai campos específicos)
+    ↓
+data_validators.py (valida CPF, datas)
+    ↓
+excel_exporter.py (exporta para Excel)
